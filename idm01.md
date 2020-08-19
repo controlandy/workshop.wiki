@@ -76,7 +76,7 @@ Una vez instalado los paquetes necesarios para el servidor Red Hat IDM procedemo
 
 En caso de no contar un registro DNS podemos utilizar el registro local en el archivo `/etc/hosts` para cumplir con el proceso de instalación hasta que el administrador de red cree el registro en el DNS corporativo
 
-`# echo "idm.opennova.pe" >> /etc/hosts`
+`# echo "<IP_LOCAL> idm.opennova.pe" >> /etc/hosts`
 
 
 
