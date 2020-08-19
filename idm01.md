@@ -16,11 +16,11 @@
 </p>
 <p>
 <strong>Laboratorios:</strong>
-<br><strong>- Caso practico de instalación de Red Hat IDM</strong>
-<br><strong>- Caso practico de instalación de Red Hat IDM</strong>
-<br><strong>- Caso practico de instalación de Red Hat IDM</strong>
+<br><strong>- Instalación de Red Hat IDM</strong>
+<br><strong>- Instalación de Red Hat IDM</strong>
+<br><strong>- Instalación de Red Hat IDM</strong>
 
-## Caso practico de instalación de Red Hat IDM
+## Instalación de Red Hat IDM
 
 El proceso de instalación inicia con la habilitación de los repositorios de sistema operativo `rhel-8-for-x86_64-baseos-rpms` y `rhel-8-for-x86_64-appstream-rpms` con los comandos:
 
