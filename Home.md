@@ -7,4 +7,4 @@
 
 <h3>Red Hat Satellite</h3>
 
-<h3><a href="idm/README.md">Red Hat Identity Management</a></h3>
+<h3><a href="wiki/idm">Red Hat Identity Management</a></h3>
