@@ -1,6 +1,6 @@
 <h1><p align="center">
 <br>Workshop elaborado para el cliente ABC
-![](https://github.com/controlandy/workshop/blob/master/content/on.gif)
+<p align="center"><img src="https://github.com/controlandy/workshop/blob/master/content/on.gif" alt="IDM logo">
 <br><a href="https://www.opennova.pe/"><strong>OpenNova Training </strong></a>
 <br>
 </p>
