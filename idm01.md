@@ -11,10 +11,54 @@
 </p>
 <p>
 <strong>Secciones:</strong>
-<br>- Particionamiento, formateo y montaje persistente de particiones linux simples.(Teorico - Practico)
-<br>- Particionamient, formateo y montaje persisten de particiones swap.(Teorico - Practico)
+<br>-  .(Teórico - Practico)
+<br>- Particionamient, formateo y montaje persisten de particiones swap.(Teórico - Practico)
 </p>
 <p>
-<strong>Laboratorio:</strong>
-<br>- Caso practico de creacion de particiones linux y swap.
+<strong>Laboratorios:</strong>
+<br><strong>- Caso practico de instalacion de Red IDM</strong>
+
+El proceso de instalación inicia con la habilitación de los repositorios de sistema operativo `rhel-8-for-x86_64-baseos-rpms` y `rhel-8-for-x86_64-appstream-rpms` con los comandos:
+
+`# subscription-manager repos --enable=rhel-8-for-x86_64-baseos-rpms`
+
+`# subscription-manager repos --enable=rhel-8-for-x86_64-appstream-rpms`
+
+
+En caso de no contar con una suscripción activa, se puede utilizar un repositorio creado a partir del ISO de RHEL 8.2 editando el archivo de configuración de repositorio en la ruta `/etc/yum.repos.d/rhel.repo` con el siguiente contenido:
+<br>`[BaseOS]`
+<br>`name=BaseOS`
+<br>`enabled=1`
+<br>`baseurl=<ruta de la ISO montada>/BaseOS`
+<br>`gpgcheck=1`
+<br>`gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release`
+<br>`###`
+<br>`[AppStream]`
+<br>`name=AppStream`
+<br>`enabled=1`
+<br>`baseurl=<ruta de la ISO montada>/AppStream`
+<br>`gpgcheck=1`
+<br>`gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release`
+
+El comando `yum repolist` nos permitirá validar la disponibilidad de los repositorios ya sean por suscripción o por ISO
+
+`# yum repolist`
+
+Al validar la disponibilidad de los repositorios se podrá activar el módulo de IDM con:
+
+`# yum module enable idm:DL1`
+
+`# yum distro-sync`
+
+Finalmente, el proceso de instalación se podrá iniciar con el comando:
+
+`yum module install idm:DL1/server`
+
+Considerar que el proceso de instalación puede realizarse con diferentes módulos además del servidor base, también existen otros módulos:
+<br>- server
+<br>- dns
+<br>- adtrust
+<br>- client
+
+
 </p>
