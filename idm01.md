@@ -44,20 +44,6 @@ gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
 ```
 
 
-<br>`[BaseOS]`
-<br>`name=BaseOS`
-<br>`enabled=1`
-<br>`baseurl=<ruta de la ISO montada>/BaseOS`
-<br>`gpgcheck=1`
-<br>`gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release`
-<br>`###`
-<br>`[AppStream]`
-<br>`name=AppStream`
-<br>`enabled=1`
-<br>`baseurl=<ruta de la ISO montada>/AppStream`
-<br>`gpgcheck=1`
-<br>`gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release`
-
 El comando `yum repolist` nos permitirá validar la disponibilidad de los repositorios ya sean por suscripción o por ISO
 
 `# yum repolist`
