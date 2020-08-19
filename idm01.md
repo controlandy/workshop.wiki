@@ -16,11 +16,9 @@
 </p>
 <p>
 <strong>Laboratorios:</strong>
-<br><strong>- [Caso practico de instalación de Red Hat IDM](##caso-practico-de-instalación-de-red-hat-idm)</strong>
-<br><strong>- [Caso practico de instalación de Red Hat IDM](##caso-practico-de-instalación-de-red-hat-idm)</strong>
-<br><strong>- [Caso practico de instalación de Red Hat IDM](##caso-practico-de-instalación-de-red-hat-idm)</strong>
-
-
+<br><strong>- Caso practico de instalación de Red Hat IDM</strong>
+<br><strong>- Caso practico de instalación de Red Hat IDM</strong>
+<br><strong>- Caso practico de instalación de Red Hat IDM</strong>
 
 ## Caso practico de instalación de Red Hat IDM
 
