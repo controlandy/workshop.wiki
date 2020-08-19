@@ -27,20 +27,20 @@ El proceso de instalación inicia con la habilitación de los repositorios de si
 
 En caso de no contar con una suscripción activa, se puede utilizar un repositorio creado a partir del ISO de RHEL 8.2 editando el archivo de configuración de repositorio en la ruta `/etc/yum.repos.d/rhel.repo` con el siguiente contenido:
 ```text
-<br>`[BaseOS]`
-<br>`name=BaseOS`
-<br>`enabled=1`
-<br>`baseurl=<ruta de la ISO montada>/BaseOS`
-<br>`gpgcheck=1`
-<br>`gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release`
-<br>`###`
-<br>`[AppStream]`
-<br>`name=AppStream`
-<br>`enabled=1`
-<br>`baseurl=<ruta de la ISO montada>/AppStream`
-<br>`gpgcheck=1`
-<br>`gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release`
-
+[BaseOS]
+name=BaseOS
+enabled=1
+baseurl=<ruta de la ISO montada>/BaseOS
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
+###
+[AppStream]
+name=AppStream
+enabled=1
+baseurl=<ruta de la ISO montada>/AppStream
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
+###
 ```
 
 
