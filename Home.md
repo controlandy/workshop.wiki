@@ -1,5 +1,6 @@
 <h1><p align="center">
 <br>Workshop elaborado para el cliente ABC
+![](https://github.com/controlandy/workshop/blob/master/content/on.gif)
 <br><a href="https://www.opennova.pe/"><strong>OpenNova Training </strong></a>
 <br>
 </p>
