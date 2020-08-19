@@ -69,7 +69,6 @@ Considerar que el proceso de instalación puede realizarse con diferentes módul
 <br>- client
 
 Ahora podemos instalar los modulos de dns y el cliente idm
-
 <br>`# dnf module install idm:DL1/dns`
 <br>`# dnf module install idm:DL1/client`
 
