@@ -1,5 +1,4 @@
-<p align="center">
-    <img src="content/idm.png" alt="IDM logo">
+<p align="center"><img src="blob/master/content/idm.png" alt="IDM logo">
 </p>
 <h1 align="center">Red Hat Identity Management</h1>
 <p align="center">
