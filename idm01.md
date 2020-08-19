@@ -26,6 +26,10 @@ El proceso de instalación inicia con la habilitación de los repositorios de si
 
 
 En caso de no contar con una suscripción activa, se puede utilizar un repositorio creado a partir del ISO de RHEL 8.2 editando el archivo de configuración de repositorio en la ruta `/etc/yum.repos.d/rhel.repo` con el siguiente contenido:
+â”‚abc
+â”‚abc
+â”‚abc
+
 <br>`[BaseOS]`
 <br>`name=BaseOS`
 <br>`enabled=1`
