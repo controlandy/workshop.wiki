@@ -26,9 +26,41 @@ El proceso de instalación inicia con la habilitación de los repositorios de si
 
 
 En caso de no contar con una suscripción activa, se puede utilizar un repositorio creado a partir del ISO de RHEL 8.2 editando el archivo de configuración de repositorio en la ruta `/etc/yum.repos.d/rhel.repo` con el siguiente contenido:
-â”‚abc
-â”‚abc
-â”‚abc
+```text
+bootstrap/
+â””â”€â”€ dist/
+    â”œâ”€â”€ css/
+    â”‚   â”œâ”€â”€ bootstrap-grid.css
+    â”‚   â”œâ”€â”€ bootstrap-grid.css.map
+    â”‚   â”œâ”€â”€ bootstrap-grid.min.css
+    â”‚   â”œâ”€â”€ bootstrap-grid.min.css.map
+    â”‚   â”œâ”€â”€ bootstrap-reboot.css
+    â”‚   â”œâ”€â”€ bootstrap-reboot.css.map
+    â”‚   â”œâ”€â”€ bootstrap-reboot.min.css
+    â”‚   â”œâ”€â”€ bootstrap-reboot.min.css.map
+    â”‚   â”œâ”€â”€ bootstrap-utilities.css
+    â”‚   â”œâ”€â”€ bootstrap-utilities.css.map
+    â”‚   â”œâ”€â”€ bootstrap-utilities.min.css
+    â”‚   â”œâ”€â”€ bootstrap-utilities.min.css.map
+    â”‚   â”œâ”€â”€ bootstrap.css
+    â”‚   â”œâ”€â”€ bootstrap.css.map
+    â”‚   â”œâ”€â”€ bootstrap.min.css
+    â”‚   â””â”€â”€ bootstrap.min.css.map
+    â””â”€â”€ js/
+        â”œâ”€â”€ bootstrap.bundle.js
+        â”œâ”€â”€ bootstrap.bundle.js.map
+        â”œâ”€â”€ bootstrap.bundle.min.js
+        â”œâ”€â”€ bootstrap.bundle.min.js.map
+        â”œâ”€â”€ bootstrap.esm.js
+        â”œâ”€â”€ bootstrap.esm.js.map
+        â”œâ”€â”€ bootstrap.esm.min.js
+        â”œâ”€â”€ bootstrap.esm.min.js.map
+        â”œâ”€â”€ bootstrap.js
+        â”œâ”€â”€ bootstrap.js.map
+        â”œâ”€â”€ bootstrap.min.js
+        â””â”€â”€ bootstrap.min.js.map
+```
+
 
 <br>`[BaseOS]`
 <br>`name=BaseOS`
