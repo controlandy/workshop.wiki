@@ -7,7 +7,7 @@
 <p>
 <strong>Objetivos:</strong>
 <br>- Implementar Red Hat Identity Management
-<br>- Actualizar la instalacion de Red Hat Identity Management
+<br>- Actualizar la instalación de Red Hat Identity Management
 </p>
 <p>
 <strong>Secciones:</strong>
@@ -16,11 +16,11 @@
 </p>
 <p>
 <strong>Laboratorios:</strong>
+<br><strong>- Instalación del servidor Red Hat IDM</strong>
 <br><strong>- Instalación de Red Hat IDM</strong>
 <br><strong>- Instalación de Red Hat IDM</strong>
-<br><strong>- Instalación de Red Hat IDM</strong>
-
-## Instalación de Red Hat IDM
+</p>
+## Instalación del servidor Red Hat IDM
 
 El proceso de instalación inicia con la habilitación de los repositorios de sistema operativo `rhel-8-for-x86_64-baseos-rpms` y `rhel-8-for-x86_64-appstream-rpms` con los comandos:
 
@@ -68,5 +68,18 @@ Considerar que el proceso de instalación puede realizarse con diferentes módul
 <br>- adtrust
 <br>- client
 
+## Configuración del servidor Red Hat IDM
 
-</p>
+Una vez instalado los paquetes necesarios para el servidor Red Hat IDM procedemos a configurar el servicio, para ello primero debemos validar que el servidor cumpla una resolución de nombres básica con el comando `dig`
+
+`# dig +short server.example.com`
+
+En caso de no contar un registro DNS podemos utilizar el registro local en el archivo `/etc/hosts` para cumplir con el proceso de instalación hasta que el administrador de red cree el registro en el DNS corporativo
+
+`# echo "idm.opennova.pe" >> /etc/hosts`
+
+
+
+
+
+
