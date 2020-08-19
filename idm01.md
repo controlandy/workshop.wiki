@@ -1,7 +1,7 @@
 <h1>Entendimiento y visualización del proceso de instalación</h1>
 
 <p><strong>Meta:</strong>
-Entender el proceso de instalación de la solución Red Hat Identity Management así como el diseño básico para una correcta implementación.
+<br>Entender el proceso de instalación de la solución Red Hat Identity Management así como el diseño básico para una correcta implementación.
 </p>
 <p>
 <strong>Objetivos:</strong>
