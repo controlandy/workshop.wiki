@@ -20,7 +20,8 @@
 <br><strong>- Instalación de Red Hat IDM</strong>
 <br><strong>- Instalación de Red Hat IDM</strong>
 </p>
-## Instalación del servidor Red Hat IDM
+
+<strong>Instalación del servidor Red Hat IDM</strong>
 
 El proceso de instalación inicia con la habilitación de los repositorios de sistema operativo `rhel-8-for-x86_64-baseos-rpms` y `rhel-8-for-x86_64-appstream-rpms` con los comandos:
 
